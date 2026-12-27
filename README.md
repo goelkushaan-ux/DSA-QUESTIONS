@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0342-power-of-four) |
 | [0445-add-two-numbers-ii](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0445-add-two-numbers-ii) |
@@ -1106,6 +1107,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0706-design-hashmap) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 hi this is kushaan
