@@ -1105,6 +1105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/0785-is-graph-bipartite) |
+| [1791-find-center-of-star-graph](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/1791-find-center-of-star-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/goelkushaan-ux/DSA-QUESTIONS/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
