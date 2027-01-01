@@ -12,7 +12,7 @@ public:
         }
         count=0;
         for(int i=0;i<nums.size();i++) if(nums[i]==a) count++;
-        if(count>nums.size()/2) return a;
+        // if(count>nums.size()/2) return a;
         return a;
     }
 };
